@@ -1,7 +1,47 @@
 .venv/
+venv/
+env/
+
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
 .ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+*.log
+*.sqlite3
+*.db
+
+.env
+.env.*
+
+# Project outputs and serialized models
+artifacts/
+models/
+outputs/
+reports/
+checkpoints/
+*.joblib
+*.pkl
+*.pickle
+*.sav
+
+dist/
+build/
+*.egg-info/
+
 *.csv
 *.xlsx
+
+# Notebook-exported figures
+image *.png
+
 .DS_Store
+Thumbs.db
